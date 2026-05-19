@@ -1,0 +1,6 @@
+# robots.txt — Personal Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap location (update domain when deploying)
+Sitemap: https://yourdomain.com/sitemap.xml

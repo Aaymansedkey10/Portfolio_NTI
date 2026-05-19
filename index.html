@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Primary SEO -->
+    <title>Ayman Sedky | Front End Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Ayman Sedky — Creative Front-End Developer building modern responsive web experiences. Portfolio showcasing projects, skills, education, and services."
+    />
+    <meta
+      name="keywords"
+      content="Front End Developer, Web Developer, HTML, CSS, JavaScript, TailwindCSS, Portfolio, Responsive Design, Ayman Sedky"
+    />
+    <meta name="author" content="Ayman Sedky" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://yourdomain.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ayman Sedky | Front End Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Creative Front-End Developer building modern responsive web experiences."
+    />
+    <meta property="og:image" content="https://yourdomain.com/assets/images/profile.png" />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ayman Sedky | Front End Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Creative Front-End Developer building modern responsive web experiences."
+    />
+    <meta name="twitter:image" content="https://yourdomain.com/assets/images/profile.png" />
+
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#061E29" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F1EFEC" media="(prefers-color-scheme: light)" />
+
+    <!-- Performance: preconnect & fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- Styles & LCP preload -->
+    <link rel="preload" href="assets/css/style.css" as="style" />
+    <link rel="preload" href="assets/images/profile.png" as="image" type="image/png" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+
+    <!-- Prevent FOUC: apply theme before paint -->
+    <script>
+      (function () {
+        var k = 'portfolio-theme';
+        var s = localStorage.getItem(k);
+        var d =
+          s === 'dark' || (!s && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', d);
+      })();
+    </script>
+
+    <!-- JSON-LD: Person schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ayman Sedky",
+        "jobTitle": "Front End Developer",
+        "email": "aymansedkeu10@gmail.com",
+        "telephone": "+201000607106",
+        "url": "https://yourdomain.com/",
+        "sameAs": [
+          "https://linkedin.com/in/yourprofile",
+          "https://github.com/yourprofile"
+        ],
+        "knowsAbout": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "TailwindCSS",
+          "Responsive Web Design"
+        ]
+      }
+    </script>
+
+    <!-- JSON-LD: Portfolio / CreativeWork schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "Ayman Sedky Portfolio",
+        "genre": "Portfolio",
+        "inLanguage": "en",
+        "description": "Professional front-end developer portfolio showcasing projects, skills, and services.",
+        "url": "https://yourdomain.com/",
+        "author": {
+          "@type": "Person",
+          "name": "Ayman Sedky"
+        }
+      }
+    </script>
+
+    <!-- JSON-LD: WebSite schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Ayman Sedky Portfolio",
+        "url": "https://yourdomain.com/",
+        "description": "Professional front-end developer portfolio showcasing projects, skills, and services.",
+        "author": {
+          "@type": "Person",
+          "name": "Ayman Sedky"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Ayman Sedky"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="min-h-screen">
+    <a href="#main-root" class="skip-link">Skip to main content</a>
+
+    <!-- Page loader -->
+    <div id="page-loader" role="status" aria-live="polite" aria-label="Page loading">
+      <div class="loader-spinner" aria-hidden="true"></div>
+      <p class="text-sm font-medium" style="color: var(--color-text-muted)">Loading portfolio…</p>
+    </div>
+
+    <!-- Scroll progress -->
+    <div
+      id="scroll-progress"
+      role="progressbar"
+      aria-label="Page scroll progress"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    ></div>
+
+    <!-- Navbar mount point -->
+    <div id="navbar-root"></div>
+
+    <!-- Main content mount point -->
+    <main id="main-root" role="main"></main>
+
+    <!-- Back to top -->
+    <button type="button" id="back-to-top" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+      </svg>
+    </button>
+
+    <!-- App script (ES modules, deferred) -->
+    <script type="module" src="assets/js/script.js" defer></script>
+  </body>
+</html>

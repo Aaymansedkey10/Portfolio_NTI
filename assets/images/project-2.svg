@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208" role="img" aria-label="Project preview">
+  <rect width="400" height="208" fill="#123458"/>
+  <circle cx="200" cy="90" r="50" fill="#5F9598" opacity="0.5"/>
+  <rect x="60" y="150" width="280" height="16" rx="8" fill="#D4C9BE" opacity="0.6"/>
+  <rect x="100" y="175" width="200" height="10" rx="5" fill="#F1EFEC" opacity="0.4"/>
+</svg>
